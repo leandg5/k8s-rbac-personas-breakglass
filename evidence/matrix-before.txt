@@ -1,0 +1,4 @@
+persona      get-pods   delete-deployments   get-secrets  create-configmaps 
+viewer       yes        no                   no           no                
+developer    yes        yes                  no           yes               
+breakglass   no         no                   no           no                
